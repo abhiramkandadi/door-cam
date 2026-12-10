@@ -1,0 +1,3 @@
+# Keep Mac scripts in Mac format and Windows scripts in Windows format
+*.sh  text eol=lf
+*.bat text eol=crlf

@@ -1,0 +1,21 @@
+# Private: never commit these
+friend_photos/*
+!friend_photos/.gitkeep
+friend.npy
+*.npy
+clip/*
+!clip/.gitkeep
+
+# Downloaded by setup (get_models.py)
+models/*.onnx
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
